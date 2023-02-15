@@ -1,13 +1,13 @@
-Interfaces.sol - common interfaces defines
-MainContract.sol - main contract logic
-YieldTokenContract.sol - yield token rewards tokenomics (optional allowed withdrawal)
-TokenUriLogicContract.sol - dna-traits and dynamic character logics
+Interfaces.sol - common interfaces defines </br>
+MainContract.sol - main contract logic </br>
+YieldTokenContract.sol - yield token rewards tokenomics (optional allowed withdrawal) </br>
+TokenUriLogicContract.sol - dna-traits and dynamic character logics </br>
 
-Copy, past and compile on Remix
-https://remix.ethereum.org/ (enable optimization 200)
+Copy, past and compile on Remix </br>
+https://remix.ethereum.org/ (enable optimization 200) </br>
 
-Deploy MainContract
-Deploy YieldTokenContract (pass MainContract address as constructor param)
-Deploy TokenUriLogicContract (pass MainContract address as constructor param)
-Set YieldTokenContract address on the deployed MainContract (setYieldToken)
-Set TokenUriLogicContract address on the deployed MainContract (setTokenUriLogic)
+Deploy MainContract </br>
+Deploy YieldTokenContract (pass MainContract address as constructor param) </br>
+Deploy TokenUriLogicContract (pass MainContract address as constructor param) </br>
+Set YieldTokenContract address on the deployed MainContract (setYieldToken) </br>
+Set TokenUriLogicContract address on the deployed MainContract (setTokenUriLogic) </br>
